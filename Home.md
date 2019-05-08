@@ -6,7 +6,7 @@ The `F`, `X`, and `Y` decomposes into:
   - **World** (`F`) _(synonym: **Substance**)_
     - [[Asset]] _(synonyms: Variable, Thing, Subject)_
       - [[Agent]] _(synonyms: instance of F, X, Y (i.e., entity capable of world cognition [read], action [write], volition [derive target state]))_
-      - [[Place]**Dream**] _(synonyms: Space constraint)_
+      - [[Place]] _(synonyms: Space constraint)_
       - [[Event]] _(synonyms: Time constraint)_
       - [[Topic]] _(synonyms: Conceptual constraint, Definition)_
   - **We** (`X`) _(synonyms: **Process**)_
