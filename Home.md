@@ -5,20 +5,24 @@ The `F`, `X`, and `Y` decomposes into:
 - **Everything** _(synonym: Entities, Things)_
   - **World** (`F`) _(synonym: **Substance**)_
     - [[Asset]] _(synonyms: Variable, Thing, Subject)_
-      - [[Agent]] _(synonyms: instance of process `X` from `F(X)=Y` (i.e., Process performing of `world` cognition [read], `action` [write], `volition` [auto-deriving target state]))_
-      - [[Place]] _(synonyms: Space constraint content)_
-      - [[Event]] _(synonyms: Time constraint content)_
-      - [[Topic]] _(synonyms: Conceptual constraint, Definition)_
-  - **We** (`X`) _(synonyms: **Process**)_
-    - [[Action]] _(synonyms: Parameter transfer, State modification, Write/Update)_
+      - [[Agent]] _(`Q: who?`, synonyms: instance of process `X` from `F(X)=Y` (i.e., Process performing of `world` cognition [read], `action` [write], `volition` [auto-deriving target state]))_
+      - [[Place]] _(`Q: where?`, synonyms: Space constraint content)_
+      - [[Event]] _(`Q: when?`, synonyms: Time constraint content)_
+      - [[Topic]] _(`Q: about what?`, synonyms: Conceptual constraint, Definition)_
+  - **We** (`X`) _(synonym: **Process**)_
+    - [[Action]] _(`A: doing.`, synonyms: Parameter transfer, State modification, Write/Update)_
   - **Dream** (`Y`) _(synonym: **Essence**)_
     - [[Need]] _(synonyms: Variable target range, Condition, Intent)_
-      - [[Goal]] _(synonyms: Intents, Vector target domain, Conditions)_
-      - [[Idea]] _(synonyms: Variable Transform, Principle, Invention)_
-      - [[Plan]] _(synonyms: Project, Company, Organization)_
-      - [[Step]] _(synonyms: Part)_
+      - [[Goal]] _(`Q: why?`, synonyms: Intents, Vector target domain, Conditions)_
+      - [[Idea]] _(`Q: how?`, synonyms: Variable Transform, Principle, Method, Invention)_
+      - [[Plan]] _(`Q: what?`, synonyms: Project, Company, Organization)_
+      - [[Step]] _(`Q: in what order?`, synonyms: Part)_
 
 **Hypothesis:** `Agents` set [`Goals` about the `Needs`] regarding (`World: Agents, Assets, Events, Places, Topics`) and pursue them by coming up with [`Ideas`, from which they derive `Plans` as networks of `Steps`] to realize them, and instantiate the `Steps` (prototypes for action) as actual `Actions` (world parametrization events). See [details](https://wefindx.net/rationale.html).
+
+**Interpretation:** Under different circumstances, things can acquire aspects of multiple of these categories. For example, a "Human" is obviously a process that continues over space and time, therefore a "Human" may fall under the category of "Event" in time, or even "Place" space, and, as a process, it may also qualify as an instance "Idea" (as an expression of genome, which is a program, which is a "Plan"). It may also qualify for being a "Goal" (for parents), an "Asset" for an organization, or even a "Step" (or part) of some larger social scheme of things. It can be a "Topic" in context of parties thinking (reasoning, conceptualizing) about it. The same could be said about many other things. For example, analogously the "Sun" is also a process continuing over space and time, an instance of an idea of certain nuclear reactions under gravity, as a program of their initial states, which may also be an idea of the basic constants of the universe (their expression), an "Asset" for beings or planetary system or galaxy. It may also qualify as a "Goal" (for particles tied together by gravity), or as a "Step" (of evolution of life, or the galaxy). If we look more broadly, it appears that that pretty much everything has all of these aspects to it, and cannot be understood completely without understanding all of them. Incidentally, each of these categories of the vocabulary answer essential questions, satisfying the curiosities generally have about the world's things.
+
+Since these categories appear to be properties of all "Things", rather than trying to derive new sub-classes from any of them specifically (e.g., is "Human" more of an "Idea" than a "Event"?), it is more reasonable to treat them as shared properties of all instances of "Things", and we have to assign them to each of "Thing" to understand it.
 
 ## Usage
 The concepts of this wiki are available via URLs, for example, `https://github.com/wefindx/-/wiki/Asset#new`, which can be shortened by `metawiki` (PyPI package) the below mutually equivalent expressions:
