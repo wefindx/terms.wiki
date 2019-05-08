@@ -38,7 +38,7 @@ The `F`, `X`, and `Y` decomposes into:
     - `.Plan` (what?)
     - `.Step` (in what order?)
 
-It may be hard to answer them about all things, however treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive model of connected intelligence.
+Here, `Thing` inherits from the equation model `F, X, Y`. Treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive model of connected intelligence.
 
 ## Usage
 The concepts of this wiki are available via URLs, for example, `https://github.com/wefindx/-/wiki/Asset#new`, which can be shortened by `metawiki` (PyPI package) the below mutually equivalent expressions:
