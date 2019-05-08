@@ -5,7 +5,7 @@ The `F`, `X`, and `Y` decomposes into:
 - **Everything** _(synonym: Entities, Things)_
   - **World** (`F`) _(synonym: **Substance**)_
     - [[Asset]] _(synonyms: Variable, Thing, Subject)_
-      - [[Agent]] _(synonyms: instance of `X` from `F(X)=Y` (i.e., Process performin of `world` cognition [read], `action` [write], `volition` [auto-deriving target state]))_
+      - [[Agent]] _(synonyms: instance of `X` from `F(X)=Y` (i.e., Process performing of `world` cognition [read], `action` [write], `volition` [auto-deriving target state]))_
       - [[Place]] _(synonyms: Space constraint)_
       - [[Event]] _(synonyms: Time constraint)_
       - [[Topic]] _(synonyms: Conceptual constraint, Definition)_
