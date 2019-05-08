@@ -22,23 +22,23 @@ The `F`, `X`, and `Y` decomposes into:
 
 **Interpretation:** Under different circumstances, things can acquire aspects of multiple of these categories. For example, a "Human" is obviously a process that continues over space and time, therefore a "Human" may fall under the category of "Event" in time, or even "Place" in space, and, as a process, it may also qualify as an instance "Idea" (as an expression of genome, which is a program, which is a "Plan"). It may also qualify for being a "Goal" (for parents), an "Asset" for an organization, or even a "Step" (or part) of some larger social scheme of things. It can be a "Topic" in context of parties thinking (reasoning, conceptualizing) about it. The same could be said about many other things. For example, analogously the "Sun" is also a process continuing over space and time, an instance of an idea of certain nuclear reactions under gravity, as a program of their initial states, which may also be an idea of the basic constants of the universe (their expression), an "Asset" for beings or planetary system or galaxy. It may also qualify as a "Goal" (for particles tied together by gravity), or as a "Step" (of evolution of life, or the galaxy). If we look more broadly, it appears that that pretty much everything has all of these aspects to it, and cannot be understood completely without understanding all of them. Incidentally, each of these categories of the vocabulary answer essential questions, satisfying the curiosities generally have about the world's things.
 
-Since these categories appear to be properties of all "Things", rather than trying to derive new sub-classes from any of them specifically (e.g., is `"Human"` more of an `"Idea"` than a `"Event"`?), it is more reasonable to treat them as shared properties of all instances of "Things", and we have to assign them to each of "Thing" to understand it, i.e.:
+Since these categories appear to be properties of all "Things", it is reasonable to treat them as shared properties of all "Things", and require answers to questions about all of them to consider things _contextually understood_:
 
-```
-Thing(F, X, Y):
-    F(domain).assets:
-      .Agent (who?)
-      .Place (where?)
-      .Event (when?)
-      .Topic (about what?)
-    X(process).actions:
-      . `doing`
-    Y(range).targets:
-      .Goal (why?)
-      .Idea (how?)
-      .Plan (what?)
-      .Step (in what order?)
-```
+- `Thing(F, X, Y)`:
+  - `F(domain).assets`:
+    - `.Agent` (who?)
+    - `.Place` (where?)
+    - `.Event` (when?)
+    - `.Topic` (about what?)
+  - `X(process).actions`:
+    - . `doing`
+  - `Y(range).targets`:
+    - `.Goal` (why?)
+    - `.Idea` (how?)
+    - `.Plan` (what?)
+    - `.Step` (in what order?)
+
+It may be hard to answer them about all things, however treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive model of connected intelligence.
 
 ## Usage
 The concepts of this wiki are available via URLs, for example, `https://github.com/wefindx/-/wiki/Asset#new`, which can be shortened by `metawiki` (PyPI package) the below mutually equivalent expressions:
