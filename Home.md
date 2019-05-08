@@ -18,8 +18,6 @@ The `F`, `X`, and `Y` decomposes into:
       - [[Plan]] _(synonyms: Project, Company, Organization)_
       - [[Step]] _(synonyms: Part)_
 
-**Note:** objects are parameterization places, and actions are parametrization events.
-
 **Hypothesis:** `Agents` set [`Goals` about the `Needs`] regarding (`World: Agents, Assets, Events, Places, Topics`) and pursue them by coming up with [`Ideas`, from which they derive `Plans` as networks of `Steps`] to realize them, and instantiate the `Steps` (prototypes for action) as actual `Actions` (world parametrization events). See [details](https://wefindx.net/rationale.html).
 
 ## Usage
