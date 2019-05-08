@@ -1,4 +1,4 @@
-The aim of this wiki is to work as a more organized alternative to [Schema.org](https://schema.org) to explain and summarize all web data and objects. This vocabulary is designed from the first principles to decompose the [equation model](https://www.youtube.com/watch?v=e3wpZ7yWUNg), namely `F(X)=Y`, where `F` is the world, `Y` is our dream, and `X` is us, who parametrize the world to make equality: `world(we) = dream`. It is outlined and published at [wefindx.net](https://wefindx.net).
+The aim of this wiki is to work as an organized enrichment to all ontologies (such as [schema.org](https://schema.org)) relying on the concept of `Thing` or `Entity` to explain and summarize all web data and objects, by providing superclasses to the `Thing` class. This vocabulary is designed from the first principles to decompose the [equation model](https://www.youtube.com/watch?v=e3wpZ7yWUNg), namely `F(X)=Y`, where `F` is the world, `Y` is our dream, and `X` is us, who parametrize the world to make equality: `world(we) = dream`. It is outlined and published at [wefindx.net](https://wefindx.net).
 
 The `F`, `X`, and `Y` decomposes into:
 
