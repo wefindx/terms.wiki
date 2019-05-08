@@ -26,7 +26,7 @@ The same could be said about many other things. For example, analogously the `"S
 
 If we look at it more broadly, it appears that that pretty much everything has all of these aspects to it, and cannot be understood completely without understanding them. Incidentally, each of these terms in the vocabulary answer essential questions about `"Things"`.
 
-**Implications:** Since these categories appear to be properties of all "Things", it is reasonable to treat them as shared properties of all "Things", and require answers to questions about all of them to consider things _contextually understood_:
+**Implications:** Since these categories appear to be properties of all `"Things"`, it is reasonable to treat them as shared properties of all `"Things"`, and require answers to questions about all of them to consider things _contextually understood_:
 
 - `Thing(F, X, Y)`:
   - `F(domain).assets`:
