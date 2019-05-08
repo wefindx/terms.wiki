@@ -2,20 +2,23 @@ The aim of this wiki is to work as a more organized alternative to [Schema.org](
 
 The `F`, `X`, and `Y` decomposes into:
 
-- World (`F`)
-  - [[Asset]]
-  - [[Agent]]
-  - [[Place]]
-  - [[Event]]
-  - [[Topic]]
-- We (`X`)
-  - [[Action]]
-- Dream (`Y`)
-  - [[Need]]
-  - [[Goal]]
-  - [[Idea]]
-  - [[Plan]]
-  - [[Step]]
+- Everything (synonym: Entities, Things)
+  - World (`F`) _(synonym: **Substance**)_
+    - [[Asset]] _(synonyms: Variable, Thing, Subject)_
+      - [[Agent]] _(synonyms: instance of F, X, Y (i.e., entity capable of world cognition [read], action [write], volition [derive target state]))_
+      - [[Place]] _(synonyms: Space constraint)_
+      - [[Event]] _(synonyms: Time constraint)_
+      - [[Topic]] _(synonyms: Conceptual constraint, Definition)_
+  - We (`X`) _(synonyms: **Process**)_
+    - [[Action]] _(synonyms: Parameter transfer, State modification, Write/Update)_
+  - Dream (`Y`) _(synonym: **Essence**)_
+    - [[Need]] _(synonyms: Variable target range, Condition, Intent)_
+      - [[Goal]] _(synonyms: Intents, Vector target domain, Conditions)_
+      - [[Idea]] _(synonyms: Variable Transform, Principle, Invention)_
+      - [[Plan]] _(synonyms: Project, Company, Organization)_
+      - [[Step]] _(synonyms: Part)_
+
+**Note:** objects are parameterization places, and actions are parametrization events.
 
 **Hypothesis:** `Agents` set [`Goals` about the `Needs`] regarding (`World: Agents, Assets, Events, Places, Topics`) and pursue them by coming up with [`Ideas`, from which they derive `Plans` as networks of `Steps`] to realize them, and instantiate the `Steps` (prototypes for action) as actual `Actions` (world parametrization events). See [details](https://wefindx.net/rationale.html).
 
