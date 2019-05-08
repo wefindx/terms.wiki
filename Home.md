@@ -2,16 +2,16 @@ The aim of this wiki is to work as a more organized alternative to [Schema.org](
 
 The `F`, `X`, and `Y` decomposes into:
 
-- Everything _(synonym: Entities, Things)_
-  - World (`F`) _(synonym: **Substance**)_
+- **Everything** _(synonym: Entities, Things)_
+  - **World** (`F`) _(synonym: **Substance**)_
     - [[Asset]] _(synonyms: Variable, Thing, Subject)_
       - [[Agent]] _(synonyms: instance of F, X, Y (i.e., entity capable of world cognition [read], action [write], volition [derive target state]))_
-      - [[Place]] _(synonyms: Space constraint)_
+      - [[Place]**Dream**] _(synonyms: Space constraint)_
       - [[Event]] _(synonyms: Time constraint)_
       - [[Topic]] _(synonyms: Conceptual constraint, Definition)_
-  - We (`X`) _(synonyms: **Process**)_
+  - **We** (`X`) _(synonyms: **Process**)_
     - [[Action]] _(synonyms: Parameter transfer, State modification, Write/Update)_
-  - Dream (`Y`) _(synonym: **Essence**)_
+  - **Dream** (`Y`) _(synonym: **Essence**)_
     - [[Need]] _(synonyms: Variable target range, Condition, Intent)_
       - [[Goal]] _(synonyms: Intents, Vector target domain, Conditions)_
       - [[Idea]] _(synonyms: Variable Transform, Principle, Invention)_
