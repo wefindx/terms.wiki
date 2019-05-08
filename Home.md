@@ -42,7 +42,7 @@ If we look at it more broadly, it appears that that pretty much everything has a
     - `.Plan` (what?)
     - `.Step` (in what order?)
 
-Here, `Thing` inherits from the equation model `F, X, Y`. Treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive model of connected intelligence.
+Here, `Thing` inherits from the equation model `F, X, Y`. Treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive world model of connected intelligence. This can be done by identifying subjects of interests, listing them, and linking answers to the above questions about them.
 
 **Take away:** we can ask these questions about every line of code, every law and regulation, every known molecule in our bodies, every instance of data from arbitrary ontology. Ask them about everything. They are superclasses ("parents") of `"Thing"` (or `"Entity"`) class.
 
