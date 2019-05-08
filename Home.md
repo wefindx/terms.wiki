@@ -2,7 +2,7 @@ The aim of this wiki is to work as a more organized alternative to [Schema.org](
 
 The `F`, `X`, and `Y` decomposes into:
 
-- Everything (synonym: Entities, Things)
+- Everything _(synonym: Entities, Things)_
   - World (`F`) _(synonym: **Substance**)_
     - [[Asset]] _(synonyms: Variable, Thing, Subject)_
       - [[Agent]] _(synonyms: instance of F, X, Y (i.e., entity capable of world cognition [read], action [write], volition [derive target state]))_
