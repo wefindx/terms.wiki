@@ -38,8 +38,8 @@ If we look at it more broadly, it appears that that pretty much everything has a
     - . `doing`
   - `Y(range).targets`:
     - `.Goal` (why?)
-    - `.Idea` (how?)
-    - `.Plan` (what? / how specifically?)
+    - `.Idea` (how in principle?)
+    - `.Plan` (how specifically?)
     - `.Step` (in what order?)
 
 Here, `Thing` inherits from the equation model `F, X, Y`. Treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive world model of connected intelligence. This can be done by identifying subjects of interests, listing them, and linking answers to the above questions about them.
