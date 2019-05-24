@@ -6,7 +6,7 @@ The aim of this wiki is to work as an organized enrichment to all ontologies (su
 
 The same could be said about many other things. For example, analogously the `"Sun"` is also a process continuing over space and time (`"Event"` and `"Place"`), an instance (`"Plan"`) of an idea of certain nuclear reactions under gravity, as a program of their initial states, which may also be an `"Idea"` of the basic constants of the universe (and the plan - their expression), an `"Asset"` for beings or planetary system or galaxy. It may also qualify as a `"Goal"` (for particles tied together by gravity as their common urge), or as a `"Step"` (in evolution of life, the galaxy, or other long multi-part processes).
 
-**Conclusion** If we look at it more broadly, it appears that that pretty much everything has all of these aspects to it, and cannot be understood completely without understanding them. Incidentally, each of these terms in the vocabulary answer essential questions about `"Things"`.
+**Conclusion** If we look at it more broadly, it appears that that pretty much everything has all of these aspects to it (no wonder curious kids ask these questions about things), and cannot be understood completely without understanding them. Incidentally, each of these terms in the vocabulary answer essential questions about `"Things"`.
 
 **Implications:** Since these categories appear to be properties of all `"Things"`, it is reasonable to treat them as shared properties of all `"Things"`, and require answers to questions about all of them to consider things _contextually understood_:
 
