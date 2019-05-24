@@ -26,7 +26,7 @@ The same could be said about many other things. For example, analogously the `"S
 
 Here, `Thing` inherits from the equation model `F, X, Y`. Treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive world model of connected intelligence that has these answers about every thing. This can be done by identifying subjects of interests, listing them, and linking answers to the above questions about them.
 
-The above listing of questions may be not entirely understood, because of the limitations of English, therefore, here is a more comprehensive attempt to cover them. The `F`, `X`, and `Y` decomposes into:
+The above listing of questions may be not entirely understood, because of the limitations of English, therefore, here is a more comprehensive attempt to cover them through providing more synonyms. The `F`, `X`, and `Y` decomposes into:
 
 - **Everything** _(synonym: Entities, Things)_
   - **World** (`F`) _(synonym: **Substance**)_
