@@ -21,7 +21,7 @@ The same could be said about many other things. For example, analogously the `"S
   - `Y(range).targets`:
     - `.Goal` (why?)
     - `.Idea` (how in principle?)
-    - `.Plan` (how specifically?)
+    - `.Plan` (what specifically?)
     - `.Step` (in what order?)
 
 Here, `Thing` inherits from the equation model `F, X, Y`. Treating all things as instances of equation model (or on-going optimization processes), we can start building a comprehensive world model of connected intelligence that has these answers about every thing. This can be done by identifying subjects of interests, listing them, and linking answers to the above questions about them.
