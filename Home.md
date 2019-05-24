@@ -46,12 +46,7 @@ The above listing of questions may be not entirely understood, because of the li
 
 **Take away:** we can ask these questions about every line of code, every law and regulation, every known molecule in our bodies, every instance of data from arbitrary ontology. They are superclasses ("parents") of `"Thing"` (or `"Entity"`) class.
 
-## Usage
-The concepts of this wiki are available via URLs, for example, `https://github.com/wefindx/-/wiki/Asset#new`, which can be shortened by `metawiki` (PyPI package) the below mutually equivalent expressions:
-- `metawiki.name_to_url('::wefindx/Asset#new')`
-- `metawiki.ext2url('_wefindx@Asset$new')`
-- `metawiki.name_to_url('_:Asset#new')` (*to be updated, as currently it points to `infamily`)
-- `metawiki.ext2url('__Asset$new')` (*to be updated, as currently it points to `infamily`)
+To specify the answers to these questions, we must inevitably treat things in relation to contexts. For example, we can ask the answers to these questions about instances of subclasses of `Thing` or `Entity` of any ontology (like `schema.org`, `wikidata.org`, etc.) to understand their instances as part of an equation.
 
 ## Discussion
 
