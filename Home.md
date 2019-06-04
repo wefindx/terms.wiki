@@ -12,7 +12,7 @@ The same could be said about many other things. For example, analogously the `"S
 
 **Implications:** Since these categories appear to be properties of all `"Things"`, it is reasonable to treat them as shared properties of all `"Things"`, and require answers to questions about all of them to consider things _contextually understood_:
 
-## Superclasses of Entity
+## Superclasses of "Thing"
 
 - `Thing(F, X, Y)`:
   - `F(domain).assets`:
