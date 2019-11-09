@@ -1,1 +1,0 @@
-`synonyms: Variable, Thing, Subject`
