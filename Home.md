@@ -6,6 +6,8 @@ Like any other vocabularies. Just define new terms for each concept that you wan
 
 ## Convention
 
+Below are the example concepts, explaining how this vocabulary is organized.
+
 | Concept      | What is measured? | In what units it is measured? | What is mathematical domain ? |
 | :---         |     :---:         |   :---:                       |   :---:                       | 
 | [[Age]]      | time              | Years                         | **Real1DIntervalSize**        |
