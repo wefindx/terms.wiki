@@ -1,9 +1,9 @@
-# time.years
+# time-years (Real1D)
 ```yaml
 ```
-# time.days
+# time-days (Real1D)
 ```yaml
 ```
-# time.seconds
+# time-seconds (Real1D)
 ```yaml
 ```
