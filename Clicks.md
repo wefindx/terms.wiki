@@ -1,3 +1,3 @@
-# events-Count (Natural1DPoint)
+# event-Counts (Natural1DPoint)
 ```yaml
 ```
