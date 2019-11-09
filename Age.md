@@ -1,9 +1,9 @@
-# time-years (Real1DIntervalSize)
+# time-Years (Real1DIntervalSize)
 ```yaml
 ```
-# time-days (Real1DIntervalSize)
+# time-Days (Real1DIntervalSize)
 ```yaml
 ```
-# time-seconds (Real1DIntervalSize)
+# time-Seconds (Real1DIntervalSize)
 ```yaml
 ```
