@@ -1,3 +1,3 @@
-# events-AbsoluteFrequencies (Natural1DPoint)
+# events-Count (Natural1DPoint)
 ```yaml
 ```
