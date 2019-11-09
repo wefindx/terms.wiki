@@ -1,0 +1,1 @@
+# value-EUR (Real1DCoordinate)
