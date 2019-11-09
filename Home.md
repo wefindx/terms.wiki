@@ -2,7 +2,7 @@
 This wiki serves as a main repository of high level terminology used by our group to work with data sources.
 
 # How to use this Wiki
-Like any other [vocabularies](https://lov.linkeddata.es/dataset/lov/vocabs/). Just define new terms for each concept that you want to measure or track, by creating new term.
+Like any other vocabularies. Just define new terms for each concept that you want to use in your data or for normalizations, and use it.
 
 ## Convention
 
