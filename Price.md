@@ -1,1 +1,1 @@
-# value-EUR (Real1DPoint)
+# exchange-EUR (Real1DPoint)
