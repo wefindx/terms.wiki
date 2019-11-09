@@ -8,12 +8,12 @@ Like any other [vocabularies](https://lov.linkeddata.es/dataset/lov/vocabs/). Ju
 
 | Concept      | What is measured? | In what units it is measured? | What is mathematical domain ? |
 | :---         |     :---:         |   :---:                       |   :---:                       | 
-| [[Age]]      | time              | Year                          | **Real1DIntervalSize**        |
-| [[Timestamp]]| time              | Date                          | **Real1DPoint**               |
+| [[Age]]      | time              | Years                         | **Real1DIntervalSize**        |
+| [[Timestamp]]| time              | Dates                         | **Real1DPoint**               |
 | [[Distance]] | space             | LightYears                    | **Real1DIntervalSize**        |
 | [[Clicks]]   | events            | AbsoluteFrequencies           | **Natural1DPoint**            |
 | [[Pressure]] | force             | Pascals                       | **Real2DScalarField**         |
-| [[Price]]    | exchange          | Euro                          | **Real1DPoint**               |
+| [[Price]]    | exchange          | Euros                         | **Real1DPoint**               |
 | ...          | ...               | ...                           | **...**                       |
 | **Variable** | **Var-CATEGORY**  | **Var-MEASURE**               | **Var-DOMAIN**                |
 
