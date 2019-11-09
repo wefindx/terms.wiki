@@ -1,3 +1,3 @@
-# time-date (Real1DPointCoordinate)
+# time-Dates (Real1DPointCoordinate)
 ```yaml
 ```
