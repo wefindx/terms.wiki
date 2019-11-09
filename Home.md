@@ -13,7 +13,7 @@ Like any other [vocabularies](https://lov.linkeddata.es/dataset/lov/vocabs/). Ju
 | [[Distance]] | space             | LightYears                    | **Real1DIntervalSize**        |
 | [[Clicks]]   | events            | AbsoluteFrequencies           | **Natural1DPoint**            |
 | [[Pressure]] | force             | Pascals                       | **Real2DScalarField**         |
-| [[Price]]    | exchange          | Euros                         | **Real1DPoint**               |
+| [[Price]]    | exchange          | EUR                           | **Real1DPoint**               |
 | ...          | ...               | ...                           | **...**                       |
 | **Variable** | **Var-CATEGORY**  | **Var-MEASURE**               | **Var-DOMAIN**                |
 
