@@ -1,1 +1,0 @@
-`synonyms: Variable target range, Condition, Intent`
