@@ -13,7 +13,7 @@ Below are the example concepts, explaining how this vocabulary is organized.
 | [[Age]]      | time              | Years                         | **Real1DIntervalSize**        |
 | [[Timestamp]]| time              | Dates                         | **Real1DPoint**               |
 | [[Distance]] | space             | LightYears                    | **Real1DIntervalSize**        |
-| [[Clicks]]   | events            | AbsoluteFrequencies           | **Natural1DPoint**            |
+| [[Clicks]]   | events            | Count                         | **Natural1DPoint**            |
 | [[Pressure]] | force             | Pascals                       | **Real2DScalarField**         |
 | [[Price]]    | exchange          | EUR                           | **Real1DPoint**               |
 | ...          | ...               | ...                           | **...**                       |
